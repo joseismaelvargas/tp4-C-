@@ -99,6 +99,49 @@
 // La cantidad de valores que están dentro del intervalo.
 // La cantidad de valores que están fuera del intervalo.
 // La cantidad total de valores ingresados.
+using System;
+
+
+int A, B;
+int numero;
+int dentro = 0;
+int fuera = 0;
+int total = 0;
+
+
+    Console.Write("Ingrese el límite inferior A: ");
+    A = Convert.ToInt32(Console.ReadLine());
+
+    Console.Write("Ingrese el límite superior B: ");
+    B = Convert.ToInt32(Console.ReadLine());
+
+    Console.WriteLine("Ingrese números (0 para finalizar): ");
+    numero = Convert.ToInt32(Console.ReadLine());
+
+    while (numero != 0)
+    {
+        total++;
+
+        if (numero >= A && numero <= B)
+        {
+            dentro++;
+        }
+        else
+        {
+            fuera++;
+        }
+
+        numero = Convert.ToInt32(Console.ReadLine());
+    }
+
+    Console.WriteLine("Cantidad dentro del intervalo: " + dentro);
+    Console.WriteLine("Cantidad fuera del intervalo: " + fuera);
+    Console.WriteLine("Cantidad total de valores ingresados: " + total);
+
+
+
+
+
 
 // METODOS
 
@@ -193,34 +236,34 @@
 // programa deberá:
 // Mostrar el monto total a pagar por el propietario de la mascota.
 
-Console.WriteLine("Bienvenido ala vetrinaria Cruz");
-int opcion=1;
-int factura=0;
-while (opcion != 0)
-{
-    Console.WriteLine("1:servicio de baño ->$10.000");
-    Console.WriteLine("2:servicio de peluqueria ->$15.000 ");
-    Console.WriteLine("3:Vacunacion -> $20.000");
-    Console.WriteLine("4:baño +peluqueria+vacunacion");
-    Console.WriteLine("0:Salir");
-    opcion=Convert.ToInt32(Console.ReadLine());
-    switch (opcion)
-    {
-        case 1:
-        factura=factura+10000;
-        break;
-        case 2:
-        factura=factura+15000;
-        break;
-        case 3:
-        factura=factura+20000;
-        break;
-        case 4:
-        factura=factura+10000+20000+15000;
-        break;
-        default:
-        Console.WriteLine("la opcion ingresada es invalida");
-        break;
-    }
-}
-Console.WriteLine("El total a pagar es "+factura+"$");
+// Console.WriteLine("Bienvenido ala vetrinaria Cruz");
+// int opcion=1;
+// int factura=0;
+// while (opcion != 0)
+// {
+//     Console.WriteLine("1:servicio de baño ->$10.000");
+//     Console.WriteLine("2:servicio de peluqueria ->$15.000 ");
+//     Console.WriteLine("3:Vacunacion -> $20.000");
+//     Console.WriteLine("4:baño +peluqueria+vacunacion");
+//     Console.WriteLine("0:Salir");
+//     opcion=Convert.ToInt32(Console.ReadLine());
+//     switch (opcion)
+//     {
+//         case 1:
+//         factura=factura+10000;
+//         break;
+//         case 2:
+//         factura=factura+15000;
+//         break;
+//         case 3:
+//         factura=factura+20000;
+//         break;
+//         case 4:
+//         factura=factura+10000+20000+15000;
+//         break;
+//         default:
+//         Console.WriteLine("la opcion ingresada es invalida");
+//         break;
+//     }
+// }
+// Console.WriteLine("El total a pagar es "+factura+"$");
