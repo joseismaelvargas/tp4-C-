@@ -267,3 +267,38 @@ int total = 0;
 //     }
 // }
 // Console.WriteLine("El total a pagar es "+factura+"$");
+
+//  se tiene dos matrices de orden mn de valores enteros 
+// A) solicitar al usuario el valo de m y n llenar con 0 la matriz a
+// B)Realizar la carga de elemento de la matriz a 
+// C) analizar cada elemento de la matriz B si es impar negativo o multiplo de 10 en caso de que asi sea darle
+// ala matriz a el valor 1 caso contrario el valor 7 
+// D)listar la matriz a
+Console.WriteLine("Cantida de finlas");
+int fila=int.Parse(Console.ReadLine()!);
+
+Console.WriteLine("Cantida de Columnas");
+int columna=int.Parse(Console.ReadLine()!);
+
+int [,] matrizA=new int [fila,columna];
+int [,]matrizB=new int[fila,columna];
+
+// Carga
+for(int i = 0; i < fila; i++)
+{
+    for(int c = 0; i < matrizA.GetLength(i); c++)
+    {
+        matrizA[i,c]=0;
+    }
+    ;
+}
+for(int i = 0; i < fila; i++)
+{
+    for(int c = 0; i < matrizA.GetLength(i); c++)
+    {
+        Console.WriteLine("|",matrizA[i,c],"|");
+    }
+    ;
+}
+
+;
